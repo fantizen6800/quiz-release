@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.57",
-  "version_name": "3.1.57",
-  "version_code": 95,
-  "name": "v3.1.57 图片备注与连续对话",
-  "body": "- 网页搜题和发送到 App 支持填写选填备注。留空时直接发图，取消可返回原选区。\n- 设置新增连续对话，网页在同一会话续发。同一目标闲置满一小时后重开。\n- 连续发送到其他 App 时，附件带上该接收端最近两题的题图和备注，接收位置由目标 App 决定。",
-  "published_at": "2026-12-02T15:16:54Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.57/app-release.apk",
-  "apk_size": 26915050,
+  "tag_name": "v3.1.58",
+  "version_name": "3.1.58",
+  "version_code": 96,
+  "name": "v3.1.58 备注卡片和连续发图样式",
+  "body": "- 将发送前的备注卡片上移一个系统底部导航栏的高度。\n- 连续发图时，合成附件的“前文题图”和“当前题图”使用暗红标题，题图之间使用橙色分割线。\n- 安装此版本后，标题与分割线颜色都可以热更新。",
+  "published_at": "2026-12-02T15:47:33Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.58/app-release.apk",
+  "apk_size": 26917550,
   "apk_name": "app-release.apk",
-  "apk_sha256": "7ba9c1e49cc676f461da088aa7bedca57efff70b152ce9703f464fcaa88705fe"
+  "apk_sha256": "9427982e955b536f8cc092258d578ba637cbac919f662b9efacd5a7fb7dcb1d8"
 }
