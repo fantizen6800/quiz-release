@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.56",
-  "version_name": "3.1.56",
-  "version_code": 94,
-  "name": "v3.1.56 悬浮选区外观优化",
-  "body": "- 优化悬浮窗选区框：细边线配四角短折线，移除四个圆形拖点，外侧遮罩更轻。\n- 角标保留清晰的蓝白对比，选区内部保持原图；四角、四边和整框仍可拖动调整。\n- 新增独立选区视觉区域，方便后续热更新外观，沿用现有截图、裁剪和主副发送逻辑。",
-  "published_at": "2026-11-12T14:55:36Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.56/app-release.apk",
-  "apk_size": 26888886,
+  "tag_name": "v3.1.57",
+  "version_name": "3.1.57",
+  "version_code": 95,
+  "name": "v3.1.57 图片备注与连续对话",
+  "body": "- 网页搜题和发送到 App 支持填写选填备注。留空时直接发图，取消可返回原选区。\n- 设置新增连续对话，网页在同一会话续发。同一目标闲置满一小时后重开。\n- 连续发送到其他 App 时，附件带上该接收端最近两题的题图和备注，接收位置由目标 App 决定。",
+  "published_at": "2026-12-02T15:16:54Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.57/app-release.apk",
+  "apk_size": 26915050,
   "apk_name": "app-release.apk",
-  "apk_sha256": "d6ddfe9022bdfef52726efefc3f12b85983bff5a266c2619006c2413c443a531"
+  "apk_sha256": "7ba9c1e49cc676f461da088aa7bedca57efff70b152ce9703f464fcaa88705fe"
 }
