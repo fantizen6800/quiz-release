@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.62",
-  "version_name": "3.1.62",
-  "version_code": 100,
-  "name": "v3.1.62 悬浮窗备注卡片定位修复",
-  "body": "- 修复部分手机悬浮搜题时备注卡片贴底、取消和发送按钮被屏幕裁切的问题。\n- 卡片按框选实际可视高度定位。系统未提供导航栏高度时也留出上移距离。\n- 备注卡片的位置仍可通过「页面文字与布局」热更新。",
-  "published_at": "2026-12-03T03:34:17Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.62/app-release.apk",
-  "apk_size": 26931858,
+  "tag_name": "v3.1.63",
+  "version_name": "3.1.63",
+  "version_code": 101,
+  "name": "v3.1.63 鍒嗕韩鍗＄墖鏀硅繘",
+  "body": "- 发送图片到其他应用时，备注卡片统一显示「取消」和「发送题目」，与网页搜题一致。\n- 「补充说明（选填）」提示色调淡，颜色可通过界面模块热更新。\n",
+  "published_at": "2026-12-03T04:15:42Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.63/app-release.apk",
+  "apk_size": 26931490,
   "apk_name": "app-release.apk",
-  "apk_sha256": "945d54cb4b7c5813ae9f7a28b85a7a552d8ecdccef35738ec5ec635893ee76d1"
+  "apk_sha256": "42527c5980390badd62dc6207a087f756877b29083b769995b9782c86df032c0"
 }
