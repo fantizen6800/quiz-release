@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.63",
-  "version_name": "3.1.63",
-  "version_code": 101,
-  "name": "v3.1.63 鍒嗕韩鍗＄墖鏀硅繘",
-  "body": "- 发送图片到其他应用时，备注卡片统一显示「取消」和「发送题目」，与网页搜题一致。\n- 「补充说明（选填）」提示色调淡，颜色可通过界面模块热更新。\n",
-  "published_at": "2026-12-03T04:15:42Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.63/app-release.apk",
-  "apk_size": 26931490,
+  "tag_name": "v3.1.64",
+  "version_name": "3.1.64",
+  "version_code": 102,
+  "name": "v3.1.64 备注卡片样式热更新",
+  "body": "- 发送图片到其他应用时，备注卡片统一显示「取消」和「发送题目」，与网页搜题一致。\n- 没有输入时，「补充说明（选填）」使用更小字号和更淡的透明度。\n- 备注卡片的文案、配色、透明度、位置、边距、尺寸和圆角可通过界面模块热更新。",
+  "published_at": "2026-12-03T07:10:47Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.64/app-release.apk",
+  "apk_size": 26935450,
   "apk_name": "app-release.apk",
-  "apk_sha256": "42527c5980390badd62dc6207a087f756877b29083b769995b9782c86df032c0"
+  "apk_sha256": "31a4177b9fe062d897925cebcf057af6b2dc9f5de4334d597f111913d5cddba3"
 }
