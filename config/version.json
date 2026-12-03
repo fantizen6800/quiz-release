@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.61",
-  "version_name": "3.1.61",
-  "version_code": 99,
-  "name": "v3.1.61 备注卡片与手动同步",
-  "body": "- 添加文字的备注卡片在 r30 的位置上再上移一个底部导航栏高度。\n- 手动同步收到与本机同版本的镜像索引时，会继续检查其他下载源。\n- 覆盖安装此版本后，卡片位置仍可通过界面模块热更新。",
-  "published_at": "2026-12-03T03:15:41Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.61/app-release.apk",
-  "apk_size": 26931574,
+  "tag_name": "v3.1.62",
+  "version_name": "3.1.62",
+  "version_code": 100,
+  "name": "v3.1.62 悬浮窗备注卡片定位修复",
+  "body": "- 修复部分手机悬浮搜题时备注卡片贴底、取消和发送按钮被屏幕裁切的问题。\n- 卡片按框选实际可视高度定位。系统未提供导航栏高度时也留出上移距离。\n- 备注卡片的位置仍可通过「页面文字与布局」热更新。",
+  "published_at": "2026-12-03T03:34:17Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.62/app-release.apk",
+  "apk_size": 26931858,
   "apk_name": "app-release.apk",
-  "apk_sha256": "c93141d1194680b8e9cb65f738db4561c5085e5010a84fa64a18459569cc5095"
+  "apk_sha256": "945d54cb4b7c5813ae9f7a28b85a7a552d8ecdccef35738ec5ec635893ee76d1"
 }
