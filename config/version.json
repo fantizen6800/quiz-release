@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.59",
-  "version_name": "3.1.59",
-  "version_code": 97,
-  "name": "v3.1.59 连续题图提示与热更新扩展",
-  "body": "- 连续发图时，在合成图顶部明确提示只回答当前题图，并分别标记前文和当前题图。\n- 合成图的提示、分段标题和配色支持热更新。发图备注卡片的布局也可独立更新。\n- 扩大热更新覆盖，包含 OCR、长截图、通知、读屏标签、版本下载进度及带数字或应用名的提示。\n- 覆盖安装此版本后，以上配置可通过热更新调整。",
-  "published_at": "2026-12-02T16:12:45Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.59/app-release.apk",
-  "apk_size": 26930446,
+  "tag_name": "v3.1.60",
+  "version_name": "3.1.60",
+  "version_code": 98,
+  "name": "v3.1.60 备注卡片位置热更新",
+  "body": "- 添加文字的备注卡片默认在原位置上移一个手机底部导航栏的高度。\n- 上移量支持热更新，包含悬浮框选、拍照、相册和历史题图重选的发送入口。\n- 热更新时保留已输入的备注，键盘展开时按原有方式避让。",
+  "published_at": "2026-12-03T02:49:35Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.60/app-release.apk",
+  "apk_size": 26931890,
   "apk_name": "app-release.apk",
-  "apk_sha256": "929f400fe54a0c1629cbb24f257934d01c5187ec298a608f946fe805f89c206d"
+  "apk_sha256": "8113b2301ce8faa30b13f216a22baf112ba2829edfd197309721732bee1c588e"
 }
