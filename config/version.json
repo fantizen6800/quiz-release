@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.60",
-  "version_name": "3.1.60",
-  "version_code": 98,
-  "name": "v3.1.60 备注卡片位置热更新",
-  "body": "- 添加文字的备注卡片默认在原位置上移一个手机底部导航栏的高度。\n- 上移量支持热更新，包含悬浮框选、拍照、相册和历史题图重选的发送入口。\n- 热更新时保留已输入的备注，键盘展开时按原有方式避让。",
-  "published_at": "2026-12-03T02:49:35Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.60/app-release.apk",
-  "apk_size": 26931890,
+  "tag_name": "v3.1.61",
+  "version_name": "3.1.61",
+  "version_code": 99,
+  "name": "v3.1.61 备注卡片与手动同步",
+  "body": "- 添加文字的备注卡片在 r30 的位置上再上移一个底部导航栏高度。\n- 手动同步收到与本机同版本的镜像索引时，会继续检查其他下载源。\n- 覆盖安装此版本后，卡片位置仍可通过界面模块热更新。",
+  "published_at": "2026-12-03T03:15:41Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.61/app-release.apk",
+  "apk_size": 26931574,
   "apk_name": "app-release.apk",
-  "apk_sha256": "8113b2301ce8faa30b13f216a22baf112ba2829edfd197309721732bee1c588e"
+  "apk_sha256": "c93141d1194680b8e9cb65f738db4561c5085e5010a84fa64a18459569cc5095"
 }
