@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.64",
-  "version_name": "3.1.64",
-  "version_code": 102,
-  "name": "v3.1.64 备注卡片样式热更新",
-  "body": "- 发送图片到其他应用时，备注卡片统一显示「取消」和「发送题目」，与网页搜题一致。\n- 没有输入时，「补充说明（选填）」使用更小字号和更淡的透明度。\n- 备注卡片的文案、配色、透明度、位置、边距、尺寸和圆角可通过界面模块热更新。",
-  "published_at": "2026-12-03T07:10:47Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.64/app-release.apk",
-  "apk_size": 26935450,
+  "tag_name": "v3.1.65",
+  "version_name": "3.1.65",
+  "version_code": 103,
+  "name": "v3.1.65 网页搜题小窗与全屏回退",
+  "body": "- 悬浮搜题优先用小窗打开 DeepSeek 网页。系统无法打开小窗时，同一道题会继续在全屏网页中打开。\n- 网页加载或 WebView 渲染中断时安全返回，已保存的题图可在历史记录中找回。\n- 设置页移除「DeepSeek 输入方式」。该输入流程由 DeepSeek 网页热更新模块控制。",
+  "published_at": "2026-12-07T08:24:48Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.65/app-release.apk",
+  "apk_size": 26931018,
   "apk_name": "app-release.apk",
-  "apk_sha256": "31a4177b9fe062d897925cebcf057af6b2dc9f5de4334d597f111913d5cddba3"
+  "apk_sha256": "b14f67d2d48afb20c3da083e3531df115c7ed73de4e0823c8ac9d289b8fc2f21"
 }
