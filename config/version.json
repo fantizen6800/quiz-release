@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.65",
-  "version_name": "3.1.65",
-  "version_code": 103,
-  "name": "v3.1.65 网页搜题小窗与全屏回退",
-  "body": "- 悬浮搜题优先用小窗打开 DeepSeek 网页。系统无法打开小窗时，同一道题会继续在全屏网页中打开。\n- 网页加载或 WebView 渲染中断时安全返回，已保存的题图可在历史记录中找回。\n- 设置页移除「DeepSeek 输入方式」。该输入流程由 DeepSeek 网页热更新模块控制。",
-  "published_at": "2026-12-07T08:24:48Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.65/app-release.apk",
-  "apk_size": 26931018,
+  "tag_name": "v3.1.66",
+  "version_name": "3.1.66",
+  "version_code": 104,
+  "name": "v3.1.66 发送设置与页面文案热更新",
+  "body": "- 悬浮窗的主、副发送设置直接显示应用名。选择器用「使用推荐应用」恢复推荐项。\n- 升级后 DeepSeek 网页统一恢复「直接发图」。网页发送方式和重置编号支持热更新，可按网页设置。\n- 补齐历史进度和时间、网页入口、长截图引导、OCR 提示等页面文案的热更新模板。",
+  "published_at": "2026-12-07T08:42:50Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.66/app-release.apk",
+  "apk_size": 26934814,
   "apk_name": "app-release.apk",
-  "apk_sha256": "b14f67d2d48afb20c3da083e3531df115c7ed73de4e0823c8ac9d289b8fc2f21"
+  "apk_sha256": "0ed2faa250907f328916f4f29d70883aa8e6bf52bdf40fdfb354afefb3f368c3"
 }
