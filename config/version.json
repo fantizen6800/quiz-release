@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.66",
-  "version_name": "3.1.66",
-  "version_code": 104,
-  "name": "v3.1.66 发送设置与页面文案热更新",
-  "body": "- 悬浮窗的主、副发送设置直接显示应用名。选择器用「使用推荐应用」恢复推荐项。\n- 升级后 DeepSeek 网页统一恢复「直接发图」。网页发送方式和重置编号支持热更新，可按网页设置。\n- 补齐历史进度和时间、网页入口、长截图引导、OCR 提示等页面文案的热更新模板。",
-  "published_at": "2026-12-07T08:42:50Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.66/app-release.apk",
-  "apk_size": 26934814,
+  "tag_name": "v3.1.67",
+  "version_name": "3.1.67",
+  "version_code": 105,
+  "name": "v3.1.67 网页搜题、连续对话与热更新修复",
+  "body": "- 选择「识别后发送」时，回答网页只接收识别文字和补充说明。题图仍可在本地查看。\n- 修复连续对话可能误关联其他历史会话的问题。无法确认会话归属时，下一题会新开对话。\n- 小窗启动时连续搜题会按顺序发送。最近记录收到网页确认后才显示「已发送」。\n- 手动同步会比较各下载源的模块版本，减少因镜像缓存而漏掉更新的情况。\n- 自选应用的发送按钮、OCR 错误提示和同步结果支持文案热更新。",
+  "published_at": "2026-12-15T07:15:21Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.67/app-release.apk",
+  "apk_size": 26944022,
   "apk_name": "app-release.apk",
-  "apk_sha256": "0ed2faa250907f328916f4f29d70883aa8e6bf52bdf40fdfb354afefb3f368c3"
+  "apk_sha256": "a10a2735e47493258a8de5edf8c2acf94077a294f8302fcb93b324f21dc8a7fa"
 }
