@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.67",
-  "version_name": "3.1.67",
-  "version_code": 105,
-  "name": "v3.1.67 网页搜题、连续对话与热更新修复",
-  "body": "- 选择「识别后发送」时，回答网页只接收识别文字和补充说明。题图仍可在本地查看。\n- 修复连续对话可能误关联其他历史会话的问题。无法确认会话归属时，下一题会新开对话。\n- 小窗启动时连续搜题会按顺序发送。最近记录收到网页确认后才显示「已发送」。\n- 手动同步会比较各下载源的模块版本，减少因镜像缓存而漏掉更新的情况。\n- 自选应用的发送按钮、OCR 错误提示和同步结果支持文案热更新。",
-  "published_at": "2026-12-15T07:15:21Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.67/app-release.apk",
-  "apk_size": 26944022,
+  "tag_name": "v3.1.68",
+  "version_name": "3.1.68",
+  "version_code": 106,
+  "name": "v3.1.68 全新首页、历史记录与设置",
+  "body": "- 首页突出悬浮窗搜题，拍照、相册和截长图并排显示。最近三条历史记录可直接打开，左上角仍可查看最近搜题结果。\n- 手机端历史记录改为全屏，题图和标题分开显示。切换「题目记录」与「原图库」时，列表位置保持稳定。\n- 设置分为「常用设置」「识别与模型」「版本更新」。手动同步入口移至「设置 → 版本更新 → 同步最新」。\n- 调整补充说明卡片、最近结果页和大字号布局。未填写补充说明时仍可只发图片。\n- 内置「页面文字与布局」r37。完整新版界面需安装本次更新。",
+  "published_at": "2026-12-15T12:32:33Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.68/app-release.apk",
+  "apk_size": 26987270,
   "apk_name": "app-release.apk",
-  "apk_sha256": "a10a2735e47493258a8de5edf8c2acf94077a294f8302fcb93b324f21dc8a7fa"
+  "apk_sha256": "ed7dcadba9a2802dd3148e28659478d13160d348a19be3069ed71385266f96e7"
 }
