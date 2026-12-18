@@ -1,12 +1,12 @@
 {
-  "tag_name": "v3.1.69",
-  "version_name": "3.1.69",
-  "version_code": 107,
-  "name": "v3.1.69 固定首页搜题入口",
-  "body": "- 首页固定悬浮窗搜题、拍照、相册、截长图和底部网页入口。历史记录只在预览区域内滚动。\n- 可用高度较小时，首页会收紧布局，方便使用搜题入口和「查看全部」。",
-  "published_at": "2026-12-17T03:13:55Z",
-  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.69/app-release.apk",
-  "apk_size": 26990410,
+  "tag_name": "v3.1.70",
+  "version_name": "3.1.70",
+  "version_code": 108,
+  "name": "v3.1.70 首页叠层卡片与入场动效",
+  "body": "- 首页悬浮窗搜题卡新增斜叠背卡和半透明题图装饰，小助手与卡片错开入场。系统关闭动画时直接显示最终画面。\n- 左上角改为「最近结果」，历史记录区用蓝色突出「查看全部」。\n- 设置保存成功后直接返回首页，保存失败时仍显示原因。\n- 内置页面样式 r39，支持热更新主卡渐变、圆角、叠放高度和入场时长。",
+  "published_at": "2026-12-18T05:48:29Z",
+  "download_url": "https://github.com/fantizen6800/quiz-release/releases/download/v3.1.70/app-release.apk",
+  "apk_size": 26994430,
   "apk_name": "app-release.apk",
-  "apk_sha256": "ae3ed964a035394678c4a1ff6ee4a8b4776fe5143b3802c542698ce5c6316bfb"
+  "apk_sha256": "e06b5c320add8fb0d81e6c79e313ea0262ae4b8cc0f367e1256b7e097146a70b"
 }
